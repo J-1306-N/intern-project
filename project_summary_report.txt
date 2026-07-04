@@ -1,0 +1,16 @@
+--- Overall Performance Summary Count ---
+Performance_Category
+Excellent            4
+Average              2
+Needs Improvement    2
+Good                 2
+
+--- Domain-Wise Average Performance ---
+DOMAIN
+Data Sci    86.11
+Python      71.67
+Web Dev     60.72
+
+--- Top Performing Intern ---
+INTERN_ID NAME DOMAIN  Completion_Percentage
+   INT004 Lubi Python                  100.0

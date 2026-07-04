@@ -1,0 +1,11 @@
+INTERN_ID,NAME,DOMAIN,Tasks_Assigned,Tasks_Completed,Project_Status,Remarks,Completion_Percentage,Performance_Category
+INT001,Akash,Python,10,9,In Progress,Good logic skill,90.0,Excellent
+INT002,Arun,Data Sci,12,11,In Progress,Excellent work,91.67,Excellent
+INT003,Anitha,Web Dev,8,4,In Progress,Need to speed up,50.0,Average
+INT004,Lubi,Python,15,15,Completed,Highly dedicated,100.0,Excellent
+INT005,Nithila,Web Dev,10,3,In Progress,Slow progress,30.0,Needs Improvement
+INT006,Jeeva,Data Sci,6,5,In Progress,Consistent,83.33,Good
+INT007,Dharshan,Web Dev,10,7,In Progress,Average,70.0,Average
+INT008,Nishanth,Data Sci,12,10,In Progress,Good output,83.33,Good
+INT009,Narmatha,Python,8,2,In Progress,Struggling with tasks,25.0,Needs Improvement
+INT010,Deepa,Web Dev,14,13,In Progress,Very proactive,92.86,Excellent
